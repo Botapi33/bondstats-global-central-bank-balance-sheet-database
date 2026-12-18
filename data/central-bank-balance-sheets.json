@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:03:13.050Z",
+  "generatedAt": "2026-12-18T10:38:51.980Z",
   "status": "partial",
   "methodology": {
     "comparison": "Cross-bank level comparison uses an index rebased to 100 at the selected window start. Native currencies are never added together.",
@@ -1180,7 +1180,7 @@
       "lastUpdated": "2026-12",
       "sourceStatus": "stale",
       "lastError": "fetch failed",
-      "checkedAt": "2026-12-17T11:04:25.060Z"
+      "checkedAt": "2026-12-18T10:40:04.501Z"
     },
     "ecb": {
       "slug": "ecb",
@@ -2531,9 +2531,7 @@
         }
       ],
       "lastUpdated": "2026-10",
-      "sourceStatus": "stale",
-      "lastError": "500 Internal Server Error — https://data-api.ecb.europa.eu/service/data/BSI/M.U2.N.C.T00.A.1.Z5.0000.Z01.E?format=csvdata&startPeriod=1999-01",
-      "checkedAt": "2026-12-17T11:07:26.238Z"
+      "sourceStatus": "ok"
     },
     "boj": {
       "slug": "boj",
@@ -2549,7 +2547,7 @@
       "lastUpdated": null,
       "sourceStatus": "stale",
       "lastError": "BOJ series MABJMTA returned no usable observations",
-      "checkedAt": "2026-12-17T11:07:28.571Z"
+      "checkedAt": "2026-12-18T10:40:12.441Z"
     },
     "boe": {
       "slug": "boe",
