@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:22:42.160Z",
+  "generatedAt": "2026-12-29T12:47:23.673Z",
   "status": "partial",
   "methodology": {
     "comparison": "Cross-bank level comparison uses an index rebased to 100 at the selected window start. Native currencies are never added together.",
@@ -1174,7 +1174,7 @@
         },
         {
           "date": "2026-12",
-          "value": 6749679
+          "value": 6758063
         }
       ],
       "lastUpdated": "2026-12",
@@ -2545,7 +2545,7 @@
       "lastUpdated": null,
       "sourceStatus": "stale",
       "lastError": "BOJ series MABJMTA returned no usable observations",
-      "checkedAt": "2026-12-28T13:23:02.183Z"
+      "checkedAt": "2026-12-29T12:47:27.014Z"
     },
     "boe": {
       "slug": "boe",
